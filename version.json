@@ -1,0 +1,9 @@
+{
+  "version": "1.0.2",
+  "versionCode": 3,
+  "build": "20261231-011500",
+  "githubRepo": "Vydeone/rt-video-downloader-android",
+  "branch": "main",
+  "apkUrl": "https://raw.githubusercontent.com/Vydeone/rt-video-downloader-android/main/rt-video-downloader.apk",
+  "notes": "Встроенное автообновление через GitHub и улучшенный вход через Ростелеком Паспорт (SSO)."
+}
