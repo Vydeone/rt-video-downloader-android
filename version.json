@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
-  "versionCode": 5,
-  "build": "20261231-014300",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "build": "20261231-015000",
   "githubRepo": "Vydeone/rt-video-downloader-android",
   "branch": "main",
-  "apkUrl": "https://raw.githubusercontent.com/Vydeone/rt-video-downloader-android/main/rt-video-downloader.apk",
-  "notes": "Полностью переработан экран Камер как на ПК: непрерывный таймлайн с прокруткой 1 пальцем и зумом 2 пальцами (5м–24ч), оранжевая шкала + столбики движения, живые превью-кадры при прокрутке, синхронный режим 2 камер (+2), зум видео до 6x и быстрая полоса камер ПВЗ."
+  "apkUrl": "https://raw.githubusercontent.com/Vydeone/rt-video-downloader-android/22620a08bc9073b1d1d0b786fdfb4b925a3a441a/rt-video-downloader.apk",
+  "notes": "Новый экран Камер как на ПК (непрерывный таймлайн с прокруткой и pinch-зумом 5м–24ч, столбики движения, превью-кадры, синхронный режим 2 камер +2) + мгновенная автопроверка обновлений GitHub без задержки кэша."
 }
