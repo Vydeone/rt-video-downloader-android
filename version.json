@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "build": "20261231-012800",
+  "version": "1.0.4",
+  "versionCode": 5,
+  "build": "20261231-014300",
   "githubRepo": "Vydeone/rt-video-downloader-android",
   "branch": "main",
   "apkUrl": "https://raw.githubusercontent.com/Vydeone/rt-video-downloader-android/main/rt-video-downloader.apk",
-  "notes": "Исправлено отображение окна браузерного входа Ростелеком (полноэкранный WebView + клавиатура + навигация)."
+  "notes": "Полностью переработан экран Камер как на ПК: непрерывный таймлайн с прокруткой 1 пальцем и зумом 2 пальцами (5м–24ч), оранжевая шкала + столбики движения, живые превью-кадры при прокрутке, синхронный режим 2 камер (+2), зум видео до 6x и быстрая полоса камер ПВЗ."
 }
