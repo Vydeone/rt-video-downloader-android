@@ -1,9 +1,9 @@
 {
-  "version": "1.0.6",
-  "versionCode": 7,
-  "build": "20261231-021500",
+  "version": "1.0.7",
+  "versionCode": 8,
+  "build": "20261231-023200",
   "githubRepo": "Vydeone/rt-video-downloader-android",
   "branch": "main",
-  "apkUrl": "https://raw.githubusercontent.com/Vydeone/rt-video-downloader-android/d53a36396833ffe28f1b979954a628e188e86703/rt-video-downloader.apk",
-  "notes": "Дизайн 1-в-1 с ПК-версией (Manrope + JetBrains Mono tnum, тёмно-синие карточки с тонкой обводкой, кастомные тёмные пикеры даты/времени), чистый плеер без перекрытий, pinch-to-zoom и панорамирование на видео, pinch-масштабирование и плавный скролл таймлайна, полноэкранный альбомный режим (landscape)."
+  "apkUrl": "https://raw.githubusercontent.com/Vydeone/rt-video-downloader-android/26e52ffe865c54c4d2d73ac2869d892239deca07/rt-video-downloader.apk",
+  "notes": "Плавный таймлайн 60/120 FPS (изолированный Canvas, бинарный поиск событий, непрерывный pinch-зум с привязкой к центру жеста, инерция fling, единичный seek после отпускания), убрано моргание чёрным экраном при перемотке, удалена центральная плашка зума (сброс кликом по чипу X.X×, автосброс при смене камеры), исправлены наложения бегунка на время и плашки перемотки на название камеры."
 }
